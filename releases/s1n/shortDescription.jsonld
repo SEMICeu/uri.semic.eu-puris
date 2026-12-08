@@ -1,0 +1,50 @@
+[
+  {
+    "@id": "https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/shortDescription",
+    "@type": [
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property",
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A short description of the event."
+      },
+      {
+        "@language": "en",
+        "@value": "A short description"
+      },
+      {
+        "@language": "en",
+        "@value": "A short description of the action."
+      },
+      {
+        "@language": "en",
+        "@value": "A short description of the profile."
+      },
+      {
+        "@language": "en",
+        "@value": "A short description of the article."
+      },
+      {
+        "@language": "en",
+        "@value": "A short description of the services place."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "short description"
+      },
+      {
+        "@language": "en",
+        "@value": "Short description"
+      }
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/introduction> <http://www.w3.org/2000/01/rdf-schema#comment> "A short introduction of the post."@en .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/introduction> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/> .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/introduction> <http://www.w3.org/2000/01/rdf-schema#label> "introduction"@en .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/introduction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/introduction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .

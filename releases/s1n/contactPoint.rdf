@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/contactPoint">
+    <rdfs:isDefinedBy rdf:resource="https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/"/>
+    <rdfs:comment xml:lang="en">A reference to a contact point.</rdfs:comment>
+    <rdfs:label xml:lang="en">Contact Point</rdfs:label>
+    <rdfs:label xml:lang="en">contact point</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+</rdf:RDF>

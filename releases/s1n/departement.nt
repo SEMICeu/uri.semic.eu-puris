@@ -1,0 +1,5 @@
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/departement> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/> .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/departement> <http://www.w3.org/2000/01/rdf-schema#label> "department"@en .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/departement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/departement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/departement> <http://www.w3.org/2000/01/rdf-schema#comment> "The department in which the person is affiliated to."@en .

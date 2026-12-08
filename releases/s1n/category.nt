@@ -1,0 +1,6 @@
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/category> <http://www.w3.org/2000/01/rdf-schema#label> "category"@en .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/category> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/category> <http://www.w3.org/2000/01/rdf-schema#comment> "A reference to an element in the taxonomy"@en .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/category> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/category> <http://www.w3.org/2000/01/rdf-schema#label> "Category"@en .
+<https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/category> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://uri.pit-dev.digitalwallonia.be/ns/D4WMO-Generic/> .
