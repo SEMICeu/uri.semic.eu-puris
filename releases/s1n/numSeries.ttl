@@ -1,0 +1,10 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://data.europa.eu/s1n/numSeries> a rdf:Property,
+        owl:DatatypeProperty ;
+    rdfs:label "number of data series"@en ;
+    rdfs:comment "The number of distinct time series available in the dataset that contain data. A distinct time series is defined as a unique combination of dimension values (such as country, sex, age, unit of measure, etc.) that has at least one observation value or attribute associated with it - where an attribute may include a flag even in the absence of an actual data value. Time (e.g., year) is treated as one dimension among others, not as a unit of aggregation."@en ;
+    rdfs:isDefinedBy <http://data.europa.eu/s1n/> .
+

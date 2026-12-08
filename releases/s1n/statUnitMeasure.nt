@@ -1,0 +1,5 @@
+<http://data.europa.eu/s1n/statUnitMeasure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://data.europa.eu/s1n/statUnitMeasure> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://data.europa.eu/s1n/> .
+<http://data.europa.eu/s1n/statUnitMeasure> <http://www.w3.org/2000/01/rdf-schema#label> "unit of measurement"@en .
+<http://data.europa.eu/s1n/statUnitMeasure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://data.europa.eu/s1n/statUnitMeasure> <http://www.w3.org/2000/01/rdf-schema#comment> "A unit of measurement of the observations in the dataset, for example Euro, square kilometre, purchasing power standard (PPS), full-time equivalent, percentage. Unit of measurement is a \"conceptual\" entity that applies to all distribution formats, e.g. in the case when a dataset is provided both in SDMX and in Data Cube."@en .
